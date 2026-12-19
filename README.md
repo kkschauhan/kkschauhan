@@ -4,18 +4,22 @@ I build AI products and study when software should ask a person to make a decisi
 
 [Portfolio](https://kshitijchauhan.in) · [Google Scholar](https://scholar.google.com/citations?user=K3IOT7oAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/kkschauhan/)
 
-## Why approve a `$50` refund but flag a `$45` one?
+## When should an AI assistant ask for help?
 
-In [Act or Ask](https://github.com/kkschauhan/traccia-act-or-ask), the `$50` request comes from a year-old account with no previous refunds. The `$45` request comes from a 12-day-old account with four. My example agent approves the first, sends the second to a person and blocks anything over `$1,000`.
+**ActAsk** is my research with Shreya Garg on how enterprise agents decide when to act, ask for clarification or involve a person. We study how to tune autonomy under safety constraints and evaluate the trade-off through simulation.
 
-[See the six test cases](https://github.com/kkschauhan/traccia-act-or-ask/blob/main/act_or_ask.py#L104-L111) · [Check the latest runs](https://github.com/kkschauhan/traccia-act-or-ask/actions/workflows/eval.yml) · [Read the preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6739860)
+[Read the SSRN preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6739860) · [Explore the companion implementation](https://github.com/kkschauhan/Dudebot/blob/main/docs/actask.md)
+
+**DudeBot** puts a few of those decisions in your hands. Try asking “How do I reset my password?” and then “Reset my password now.” Both requests point to the same policy. Only the first calls for instructions.
+
+[Try DudeBot](https://dudebot-mauve.vercel.app) · [Run the evaluation harness](https://github.com/kkschauhan/Dudebot/blob/main/scripts/eval.js) · [See where it struggles](https://github.com/kkschauhan/Dudebot/blob/main/docs/actask.md#where-it-still-fails)
 
 ## More experiments
 
 | Project | Question | Explore |
 | --- | --- | --- |
 | [Conflux](https://github.com/kkschauhan/Conflux) | Does rewarding cooperation work equally well in different networks? | [Run a simulation](https://conflux-eight.vercel.app) |
-| [DudeBot](https://github.com/kkschauhan/Dudebot) | Can a new hire trace an answer back to the company policy? | [Try the assistant](https://dudebot-mauve.vercel.app) |
+| [Traccia refund demo](https://github.com/kkschauhan/traccia-act-or-ask) | Can a trace show why a refund was sent for review? | [Six CI cases](https://github.com/kkschauhan/traccia-act-or-ask/actions/workflows/eval.yml) |
 | [DeepJS Plus](https://github.com/kkschauhan/DeepJSPlus) | Can a learned scheduler finish a batch of jobs faster than First Fit? | [See the results](https://github.com/kkschauhan/DeepJSPlus/blob/main/Documents/Results/Results_With_PPO.pdf) |
 | [Ghalibify](https://github.com/kkschauhan/Ghalibify) | Which Ghalib couplet captures how you feel today? | [Find a couplet](https://ghalibify.vercel.app) |
 
