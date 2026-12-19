@@ -1,6 +1,6 @@
 # Hi, I’m Kshitij
 
-I work across machine learning, full-stack engineering and product. I’m pursuing an MBA at FMS Delhi after studying computer science at IIIT Naya Raipur and working at American Express.
+I work across machine learning, full-stack engineering and product. 
 
 [Portfolio](https://kshitijchauhan.in) · [Research](https://scholar.google.com/citations?user=K3IOT7oAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/kkschauhan/)
 
