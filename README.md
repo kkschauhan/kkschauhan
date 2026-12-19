@@ -1,26 +1,24 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6FF780&width=435&lines=Welcome+to+Kshitij's+Github)](https://git.io/typing-svg)
+# Hi, I'm Kshitij Chauhan
 
-<p><img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2c1bHM5dWtzbWRrMTJ5dDUwbWVlaGZscnUzbjQ5OGtxc3A3dWhlbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/MbAkJ39zjrSFXOijgy/giphy.gif" width="50" alt="A little about me sticker" />&nbsp;<strong>A little about me…</strong></p>
+I build AI products and study when software should ask a person to make a decision. I’m pursuing an MBA at FMS Delhi after working at American Express and studying computer science at IIIT Naya Raipur.
 
-```python
+[Portfolio](https://kshitijchauhan.in) · [Google Scholar](https://scholar.google.com/citations?user=K3IOT7oAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/kkschauhan/)
 
-    def __init__(self):
-        self.name = "Kshitij Kumar Singh Chauhan"
-        self.role = "Data Science | AI/ML"
-        self.languages_spoken = ["en_IN", "hi_IN"]
-        self.code = ["Python", "C++", "C#", "SQL", "JS", "Bash"]
-        
-        self.themes = [
-            "RAG assistants", "zero-shot classification (BART-MNLI)",
-            "embeddings (SimCSE/miniLM)", "gamified learning", "clean UX"
-        ]
+## Why approve a `$50` refund but flag a `$45` one?
 
-    def say_hi(self):
-        print("👋 Hey! Thanks for dropping by — hope something here sparks an idea.")
+In [Act or Ask](https://github.com/kkschauhan/traccia-act-or-ask), the `$50` request comes from a year-old account with no previous refunds. The `$45` request comes from a 12-day-old account with four. My example agent approves the first, sends the second to a person and blocks anything over `$1,000`.
 
-    def now(self):
-        return {
-            "building": "E2E ML + tidy UX; fewer knobs, more outcomes",
-            "learning": "faster agents, cleaner product loops, better eval",
-            "fun": "chess & horse riding"
-        }    
+[See the six test cases](https://github.com/kkschauhan/traccia-act-or-ask/blob/main/act_or_ask.py#L104-L111) · [Check the latest runs](https://github.com/kkschauhan/traccia-act-or-ask/actions/workflows/eval.yml) · [Read the preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6739860)
+
+## More experiments
+
+| Project | Question | Explore |
+| --- | --- | --- |
+| [Conflux](https://github.com/kkschauhan/Conflux) | Does rewarding cooperation work equally well in different networks? | [Run a simulation](https://conflux-eight.vercel.app) |
+| [DudeBot](https://github.com/kkschauhan/Dudebot) | Can a new hire trace an answer back to the company policy? | [Try the assistant](https://dudebot-mauve.vercel.app) |
+| [DeepJS Plus](https://github.com/kkschauhan/DeepJSPlus) | Can a learned scheduler finish a batch of jobs faster than First Fit? | [See the results](https://github.com/kkschauhan/DeepJSPlus/blob/main/Documents/Results/Results_With_PPO.pdf) |
+| [Ghalibify](https://github.com/kkschauhan/Ghalibify) | Which Ghalib couplet captures how you feel today? | [Find a couplet](https://ghalibify.vercel.app) |
+
+## Open source
+
+I’ve proposed changes to [how Traccia counts tokens and costs for LangChain responses](https://github.com/traccia-ai/traccia-py/pull/118) and [how OpenCode reminds models of project instructions after context compaction](https://github.com/anomalyco/opencode/pull/73641).
