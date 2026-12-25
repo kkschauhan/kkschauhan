@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Kshitij Chauhan. I build AI agents that know when to stop. A payment you asked for is sent. An account number a web page slipped in is held for you.">
-</picture>
+<p><img src="assets/header-dark.svg" width="100%" alt="Kshitij Chauhan. I build AI agents that know when to stop. A payment you asked for is sent. An account number a web page slipped in is held for you."></p>
 
 I work on AI agents: building them, evaluating them and keeping them safe. I spent two years in Data Science (AI/ML) at American Express, and before that did machine learning research at Samsung R&D. I was an ICPC Regionalist in 2023.
 
@@ -15,10 +12,7 @@ I work on AI agents: building them, evaluating them and keeping them safe. I spe
 
 I tested it on [AgentDojo](https://github.com/ethz-spylab/agentdojo), a public benchmark from ETH Zurich and Invariant Labs, using an agent that obeys every attack.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/agentdojo-dark.svg">
-  <img src="assets/agentdojo-light.svg" width="100%" alt="Attacks that got through: 566 of 566 for an agent on its own, 0 of 566 with Customshouse.">
-</picture>
+<p><img src="assets/agentdojo-dark.svg" width="100%" alt="Attacks that got through: 566 of 566 for an agent on its own, 0 of 566 with Customshouse."></p>
 
 With a person answering its questions, 90 of the 97 tasks still get done. [How I measured it, and where it falls short.](https://github.com/kkschauhan/customshouse#results)
 
