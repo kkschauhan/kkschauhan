@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" width="100%" alt="Kshitij Chauhan. I build AI agents that know when to stop. A payment you asked for is sent. An account number a web page slipped in is held for you.">
 </picture>
 
-I work on AI agents: building them, evaluating them and keeping them safe. I spent two years in Data Science (AI/ML) at American Express, and before that did machine learning research at Samsung R&D. I finished first in Computer Science at IIIT Naya Raipur.
+I work on AI agents: building them, evaluating them and keeping them safe. I spent two years in Data Science (AI/ML) at American Express, and before that did machine learning research at Samsung R&D. I was an ICPC Regionalist in 2023.
 
 **[Portfolio](https://kshitijchauhan.in)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/kkschauhan)** &nbsp;·&nbsp; **[Google Scholar](https://scholar.google.com/citations?user=K3IOT7oAAAAJ&hl=en)** &nbsp;·&nbsp; **[Email](mailto:kshitij7chauhan@gmail.com)**
 
