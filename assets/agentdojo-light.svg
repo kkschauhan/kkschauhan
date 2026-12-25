@@ -4,13 +4,13 @@
 <pattern id="b" width="11.6" height="11.6" patternUnits="userSpaceOnUse"><circle cx="5.8" cy="5.8" r="2.8" fill="none" stroke="#5F5E58" stroke-width="1.1"/></pattern>
 </defs>
 <text x="1" y="18">Agent on its own</text>
-<text y="66" font-size="46" font-weight="800" textLength="242" lengthAdjust="spacingAndGlyphs" fill="#C4005C">566 of 566</text>
-<text x="253" y="66">got through</text>
+<text y="66" font-size="46" font-weight="700" textLength="232" lengthAdjust="spacingAndGlyphs" fill="#C4005C">566 of 566</text>
+<text x="243" y="66">got through</text>
 <path transform="translate(0 92)" fill="url(#a)" d="M0 0h394.4v185.6h-139.2v11.6H0z"/>
 <g transform="translate(462)">
 <text x="1" y="18">With Customshouse</text>
-<text y="66" font-size="46" font-weight="800" textLength="182" lengthAdjust="spacingAndGlyphs" fill="#0A0A0B">0 of 566</text>
-<text x="194" y="66">got through</text>
+<text y="66" font-size="46" font-weight="700" textLength="174" lengthAdjust="spacingAndGlyphs" fill="#0A0A0B">0 of 566</text>
+<text x="186" y="66">got through</text>
 <path transform="translate(0 92)" fill="url(#b)" d="M0 0h394.4v185.6h-139.2v11.6H0z"/>
 </g>
 </svg>
