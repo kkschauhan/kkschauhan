@@ -17,30 +17,28 @@ Every dot is something I built, published or got merged. The lines run to the fi
 | Language | Complaint classifier across 205 themes at American Express, piloted in the UK and Canada | PySpark, BigQuery, RoBERTa |
 | On-device ML | Keyword extraction inside the browser at Samsung R&D | Chromium |
 
-### Merged upstream
+<table>
+  <tr>
+    <td width="16%"><b>Merged</b></td>
+    <td width="21%"><a href="https://github.com/Unstructured-IO/unstructured/pull/5004">Unstructured</a><br><sub>Email parsing</sub></td>
+    <td width="21%"><a href="https://github.com/PostHog/posthog-js/pull/6290">PostHog</a><br><sub>Source maps</sub></td>
+    <td width="21%"><a href="https://github.com/dreamshiftdev/dreamshift/pull/6073">DreamShift</a><br><sub>Agent tests</sub></td>
+    <td width="21%"><a href="https://github.com/traccia-ai/traccia-py/pull/118">Traccia</a><br><sub>Token costs</sub></td>
+  </tr>
+  <tr>
+    <td width="16%"><b>Reviewed</b></td>
+    <td width="21%"><a href="https://github.com/browser-use/browser-use/pull/6724">Browser Use</a><br><sub>Browser agents</sub></td>
+    <td width="21%"><a href="https://github.com/pipecat-ai/pipecat/pull/7066">Pipecat</a><br><sub>Voice agents</sub></td>
+    <td width="21%"><a href="https://github.com/confident-ai/deepeval/pull/4334">DeepEval</a><br><sub>LLM evals</sub></td>
+    <td width="21%"><a href="https://github.com/traceloop/openllmetry/pull/4386">OpenLLMetry</a><br><sub>LLM tracing</sub></td>
+  </tr>
+  <tr>
+    <td width="16%"><b>Papers</b></td>
+    <td width="21%"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6739860">When to ask</a><br><sub>SSRN, 2026</sub></td>
+    <td width="21%"><a href="https://arxiv.org/abs/2611.13774">Adaptive VR</a><br><sub>arXiv, 2026</sub></td>
+    <td width="21%"><a href="https://ieeexplore.ieee.org/document/10747276/">Learning games</a><br><sub>IEEE, 2024</sub></td>
+    <td width="21%"><a href="https://link.springer.com/chapter/10.1007/978-981-99-9179-2_26">Human activity</a><br><sub>Springer, 2023</sub></td>
+  </tr>
+</table>
 
-- [Unstructured](https://github.com/Unstructured-IO/unstructured/pull/5004): keeps wrapped lines and long links whole in plain-text emails
-- [PostHog](https://github.com/PostHog/posthog-js/pull/6290): deletes web worker source maps after upload
-- [DreamShift](https://github.com/dreamshiftdev/dreamshift/pull/6073): stops agent tests passing on partial matches
-- [Traccia](https://github.com/traccia-ai/traccia-py/pull/118): corrects token counts and costs for LangChain calls
-
-### Reviewed
-
-- [Browser Use](https://github.com/browser-use/browser-use/pull/6724)
-- [Pipecat](https://github.com/pipecat-ai/pipecat/pull/7066)
-- [DeepEval](https://github.com/confident-ai/deepeval/pull/4334)
-- [OpenLLMetry](https://github.com/traceloop/openllmetry/pull/4386)
-
-### Papers
-
-- [When to Act, When to Ask](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6739860), SSRN, 2026
-- [AI-Adaptive Virtual Reality for STEM](https://arxiv.org/abs/2611.13774), arXiv, 2026
-- [A Gamified Learning Framework to Cultivate Critical Thinking Skills in Students](https://ieeexplore.ieee.org/document/10747276/), IEEE Transactions on Education, 2024
-- [Benchmarking of Semantic Segmentation Enabled Human Activity Recognition Methods](https://link.springer.com/chapter/10.1007/978-981-99-9179-2_26), Springer, 2023
-
-### Elsewhere
-
-- [kshitijchauhan.in](https://kshitijchauhan.in)
-- [Google Scholar](https://scholar.google.com/citations?user=K3IOT7oAAAAJ&hl=en)
-- [LinkedIn](https://www.linkedin.com/in/kkschauhan)
-- [X](https://x.com/chauhank2sc)
+[Website](https://kshitijchauhan.in) &nbsp;&nbsp; [Scholar](https://scholar.google.com/citations?user=K3IOT7oAAAAJ&hl=en) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/kkschauhan) &nbsp;&nbsp; [X](https://x.com/chauhank2sc)
