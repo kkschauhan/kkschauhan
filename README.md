@@ -1,20 +1,24 @@
-Hi, I'm Kshitij. I work on AI agents, mostly on when they should stop and ask you first.
+I'm an AI engineer. I work across agents, security, evaluation, language, vision and reinforcement learning, and I like building the whole thing, from the model to the screen people use.
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/target-phone.svg">
-  <img src="assets/target.svg" width="100%" alt="A shooting target. The rings are the years 2022 to 2026, and the shots are projects, papers and merged fixes.">
+  <source media="(max-width: 600px)" srcset="assets/work-phone.svg">
+  <img src="assets/work.svg" width="100%" alt="A wheel of ten fields: agents, security, evals, systems, data, language, vision, games and 3D, simulation and web. Each dot inside is a project, paper or merged fix from 2022 to 2026, joined by lines to the fields it uses.">
 </picture>
 
-I shoot air rifle, so here are my projects, papers and merged fixes on a target. Each ring is a year, with 2026 in the middle.
+Every dot is something I built, published or got merged. The lines run to the fields it uses, and the rings are years, with 2026 in the middle. The layout comes from an air rifle target, since shooting is my sport.
 
-Right now I'm building [Customshouse](https://github.com/kkschauhan/customshouse), which checks what a browser agent is about to send before it sends it.
+| Field | Work | Built with |
+| :-- | :-- | :-- |
+| Agent security | [Customshouse](https://github.com/kkschauhan/customshouse) traces every value a browser agent sends back to whoever wrote it, and holds what you didn't ask for | Python, FastAPI, Playwright, CDP, Cedar, MCP |
+| Agents and evals | [DudeBot](https://github.com/kkschauhan/Dudebot) answers with sources and confirms before it acts, with 87 prompts replayed to test its decisions | Node.js, RAG, Groq, GitHub Actions |
+| Reinforcement learning | [DeepJS Plus](https://github.com/kkschauhan/DeepJSPlus) learns to schedule data center jobs with PPO | Python, TensorFlow, SimPy |
+| Simulation | [Conflux](https://github.com/kkschauhan/Conflux) runs public goods games on networks, to see when cooperation holds | TypeScript, Next.js |
+| Vision | [FitZen](https://github.com/kkschauhan/FitZen) checks exercise form from a webcam | MediaPipe, React |
+| Language | Complaint classifier across 205 themes at American Express, piloted in the UK and Canada | PySpark, BigQuery, RoBERTa |
+| On-device ML | Keyword extraction inside the browser at Samsung R&D | Chromium |
 
-A few older things you can open and play with:
+**Merged upstream:** [Unstructured](https://github.com/Unstructured-IO/unstructured/pull/5004), [PostHog](https://github.com/PostHog/posthog-js/pull/6290), [DreamShift](https://github.com/dreamshiftdev/dreamshift/pull/6073), [Traccia](https://github.com/traccia-ai/traccia-py/pull/118). **Reviewed:** [Browser Use](https://github.com/browser-use/browser-use/pull/6724), [Pipecat](https://github.com/pipecat-ai/pipecat/pull/7066), [DeepEval](https://github.com/confident-ai/deepeval/pull/4334), [OpenLLMetry](https://github.com/traceloop/openllmetry/pull/4386).
 
-- [Conflux](https://conflux-eight.vercel.app), a small world where you change the rules and see if people still cooperate
-- [Ghalibify](https://ghalibify.vercel.app), which finds a Ghalib couplet for whatever you're feeling
-- [DudeBot](https://dudebot-mauve.vercel.app), an office assistant that asks before it does anything
+**Papers:** [agents that know when to ask](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6739860), [adaptive VR lessons](https://arxiv.org/abs/2611.13774), [games that teach critical thinking](https://ieeexplore.ieee.org/document/10747276/), [activity recognition](https://link.springer.com/chapter/10.1007/978-981-99-9179-2_26).
 
-I also send fixes to other people's projects. The merged ones so far are in [Unstructured](https://github.com/Unstructured-IO/unstructured/pull/5004), [PostHog](https://github.com/PostHog/posthog-js/pull/6290), [DreamShift](https://github.com/dreamshiftdev/dreamshift/pull/6073) and [Traccia](https://github.com/traccia-ai/traccia-py/pull/118).
-
-There's more at [kshitijchauhan.in](https://kshitijchauhan.in). My papers are on [Google Scholar](https://scholar.google.com/citations?user=K3IOT7oAAAAJ&hl=en), and I'm on [X](https://x.com/chauhank2sc) and [LinkedIn](https://www.linkedin.com/in/kkschauhan).
+**Elsewhere:** [kshitijchauhan.in](https://kshitijchauhan.in), [Google Scholar](https://scholar.google.com/citations?user=K3IOT7oAAAAJ&hl=en), [LinkedIn](https://www.linkedin.com/in/kkschauhan), [X](https://x.com/chauhank2sc).
