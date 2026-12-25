@@ -27,15 +27,15 @@ Every dot is something I built, published or got merged. The lines run to the fi
   </tr>
   <tr>
     <td width="160"><b>Reviewed</b></td>
-    <td width="200"><a href="https://github.com/browser-use/browser-use/pull/6724">Browser Use</a><br><sub>Browser agents</sub></td>
+    <td width="200"><a href="https://github.com/browser-use/browser-use/pull/6724">Browser&nbsp;Use</a><br><sub>Browser agents</sub></td>
     <td width="200"><a href="https://github.com/pipecat-ai/pipecat/pull/7066">Pipecat</a><br><sub>Voice agents</sub></td>
     <td width="200"><a href="https://github.com/confident-ai/deepeval/pull/4334">DeepEval</a><br><sub>LLM evals</sub></td>
     <td width="200"><a href="https://github.com/traceloop/openllmetry/pull/4386">OpenLLMetry</a><br><sub>LLM tracing</sub></td>
   </tr>
   <tr>
     <td width="160"><b>Papers</b></td>
-    <td width="200"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6739860">When to ask</a><br><sub>SSRN, 2026</sub></td>
-    <td width="200"><a href="https://arxiv.org/abs/2611.13774">Adaptive VR</a><br><sub>arXiv, 2026</sub></td>
+    <td width="200"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6739860">When&nbsp;to&nbsp;ask</a><br><sub>SSRN, 2026</sub></td>
+    <td width="200"><a href="https://arxiv.org/abs/2611.13774">Adaptive&nbsp;VR</a><br><sub>arXiv, 2026</sub></td>
     <td width="200"><a href="https://ieeexplore.ieee.org/document/10747276/">Learning&nbsp;games</a><br><sub>IEEE, 2024</sub></td>
     <td width="200"><a href="https://link.springer.com/chapter/10.1007/978-981-99-9179-2_26">Human&nbsp;activity</a><br><sub>Springer, 2023</sub></td>
   </tr>
