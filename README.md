@@ -48,6 +48,7 @@ I review code too. On [Browser Use](https://github.com/browser-use/browser-use/p
 
 ## Research
 
+- **[When to Act, When to Ask](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6739860)**, SSRN, 2026. When should an AI agent at work go ahead, and when should it check with a person first?
 - **[AI-Adaptive Virtual Reality for STEM](https://arxiv.org/abs/2611.13774)**, arXiv, 2026. 120 students learned the solar system three ways. The group whose VR lesson adapted to them gained the most.
 - **[A Gamified Learning Framework to Cultivate Critical Thinking Skills in Students](https://ieeexplore.ieee.org/document/10747276/)**, IEEE Transactions on Education, 2024.
 - **[Benchmarking of Semantic Segmentation Enabled Human Activity Recognition Methods](https://link.springer.com/chapter/10.1007/978-981-99-9179-2_26)**, Springer, 2023.
