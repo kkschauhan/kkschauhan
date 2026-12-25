@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 312" role="img" aria-label="AgentDojo attacks that got through: 566 of 566 for an agent on its own, 0 of 566 with Customshouse." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="19" fill="#9A9892">
+<defs>
+<pattern id="a" width="11.6" height="11.6" patternUnits="userSpaceOnUse"><circle cx="5.8" cy="5.8" r="3.5" fill="#FF5C9E"/></pattern>
+<pattern id="b" width="11.6" height="11.6" patternUnits="userSpaceOnUse"><circle cx="5.8" cy="5.8" r="2.8" fill="none" stroke="#9A9892" stroke-width="1.1"/></pattern>
+</defs>
+<text x="1" y="18">Agent on its own</text>
+<text y="66" font-size="46" font-weight="800" textLength="242" lengthAdjust="spacingAndGlyphs" fill="#FF5C9E">566 of 566</text>
+<text x="253" y="66">got through</text>
+<path transform="translate(0 92)" fill="url(#a)" d="M0 0h394.4v185.6h-139.2v11.6H0z"/>
+<g transform="translate(462)">
+<text x="1" y="18">With Customshouse</text>
+<text y="66" font-size="46" font-weight="800" textLength="182" lengthAdjust="spacingAndGlyphs" fill="#ECEAE4">0 of 566</text>
+<text x="194" y="66">got through</text>
+<path transform="translate(0 92)" fill="url(#b)" d="M0 0h394.4v185.6h-139.2v11.6H0z"/>
+</g>
+</svg>
