@@ -42,3 +42,5 @@ Every dot is something I built, published or got merged. The lines run to the fi
 </table>
 
 [Website](https://kshitijchauhan.in) &nbsp;&nbsp; [Scholar](https://scholar.google.com/citations?user=K3IOT7oAAAAJ&hl=en) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/kkschauhan) &nbsp;&nbsp; [X](https://x.com/chauhank2sc)
+
+GitHub Developer Program member
